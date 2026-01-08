@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary ng Total Wives 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 1s ease-in;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        h1:hover {
+            transform: scale(1.05);
+        }
+
+        .year-badge {
+            display: inline-block;
+            background: #ff6b6b;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .table-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+
+        th {
+            background: rgba(255,255,255,0.1);
+            font-size: 1.1em;
+        }
+
+        td {
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        td:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateX(5px);
+        }
+
+        .picture-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .picture-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            height: 200px;
+            cursor: pointer;
+        }
+
+        .picture-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+        }
+
+        .picture-item:hover img {
+            filter: hue-rotate(180deg) saturate(150%);
+            transform: scale(1.1);
+        }
+
+        .picture-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle, transparent, rgba(255,255,255,0.3));
+            opacity: 0;
+            transition: opacity 2s ease;
+        }
+
+        .picture-item:hover::before {
+            opacity: 1;
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        .controls {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .voice-btn {
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 30px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .voice-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .voice-btn.male {
+            background: linear-gradient(45deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .voice-btn.female {
+            background: linear-gradient(45deg, #fa709a 0%, #fee140 100%);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes glow {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(255,255,255,0.5),
+                           0 0 40px rgba(255,255,255,0.3),
+                           0 0 60px rgba(255,255,255,0.1);
+            }
+            50% { 
+                box-shadow: 0 0 30px rgba(255,255,255,0.8),
+                           0 0 50px rgba(255,255,255,0.5),
+                           0 0 70px rgba(255,255,255,0.3);
+            }
+        }
+
+        .info-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .picture-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 onclick="speakText('Buod ng Kabuuang Bilang ng Asawa', 'female')">Buod ng Kabuuang Bilang ng Asawa</h1>
+            <div class="year-badge">TAON 2026</div>
+        </header>
+
+        <main class="main-content">
+            <section class="table-container">
+                <h2 onclick="speakText('Summary ng Total Wives mula Age 30 hanggang 100', 'male')" style="cursor: pointer; margin-bottom: 20px;">
+                    Summary ng Total Wives mula Age 30 hanggang 100:
+                </h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th onclick="speakText('Yunit ng Panahon', 'female')" style="cursor: pointer;">Yunit ng Panahon</th>
+                            <th onclick="speakText('Kabuuang Bilang', 'female')" style="cursor: pointer;">Kabuuang Bilang</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td onclick="speakText('Total Wives sa Taon', 'male')" style="cursor: pointer;">Total Wives sa Taon</td>
+                            <td onclick="speakText('71', 'male')" style="cursor: pointer;">71</td>
+                        </tr>
+                        <tr>
+                            <td onclick="speakText('Total Wives sa Buwan', 'male')" style="cursor: pointer;">Total Wives sa Buwan</td>
+                            <td onclick="speakText('852', 'male')" style="cursor: pointer;">852</td>
+                        </tr>
+                        <tr>
+                            <td onclick="speakText('Total Wives sa Linggo', 'male')" style="cursor: pointer;">Total Wives sa Linggo</td>
+                            <td onclick="speakText('3,704', 'male')" style="cursor: pointer;">3,704</td>
+                        </tr>
+                        <tr>
+                            <td onclick="speakText('Total Wives sa Araw', 'male')" style="cursor: pointer;">Total Wives sa Araw</td>
+                            <td onclick="speakText('25,932', 'male')" style="cursor: pointer;">25,932</td>
+                        </tr>
+                        <tr>
+                            <td onclick="speakText('Total Wives sa Oras', 'male')" style="cursor: pointer;">Total Wives sa Oras</td>
+                            <td onclick="speakText('622,368', 'male')" style="cursor: pointer;">622,368</td>
+                        </tr>
+                        <tr>
+                            <td onclick="speakText('Total Wives sa Minuto', 'male')" style="cursor: pointer;">Total Wives sa Minuto</td>
+                            <td onclick="speakText('37,342,080', 'male')" style="cursor: pointer;">37,342,080</td>
+                        </tr>
+                        <tr>
+                            <td onclick="speakText('Total Wives sa Segundo', 'male')" style="cursor: pointer;">Total Wives sa Segundo</td>
+                            <td onclick="speakText('2,240,524,800', 'male')" style="cursor: pointer;">2,240,524,800</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="picture-gallery">
+                <div class="picture-item" onclick="speakText('Magandang tanawin para sa 2026', 'female')">
+                    <img src="https://picsum.photos/seed/wife2026a/400/300.jpg" alt="Picture 1">
+                </div>
+                <div class="picture-item" onclick="speakText('Masayang pamilya sa darating na taon', 'female')">
+                    <img src="https://picsum.photos/seed/wife2026b/400/300.jpg" alt="Picture 2">
+                </div>
+                <div class="picture-item" onclick="speakText('Pag-asa at pangarap para sa kinabukasan', 'female')">
+                    <img src="https://picsum.photos/seed/wife2026c/400/300.jpg" alt="Picture 3">
+                </div>
+                <div class="picture-item" onclick="speakText('Saya at kaligayahan sa buhay', 'female')">
+                    <img src="https://picsum.photos/seed/wife2026d/400/300.jpg" alt="Picture 4">
+                </div>
+            </section>
+        </main>
+
+        <div class="controls">
+            <button class="voice-btn male" onclick="readAllData('male')">
+                🔊 Basahin Lahat (Lalaki Boses)
+            </button>
+            <button class="voice-btn female" onclick="readAllData('female')">
+                🔊 Basahin Lahat (Babae Boses)
+            </button>
+        </div>
+
+        <div class="info-card">
+            <p onclick="speakText('I-click ang anumang salita o numero para marinig ang boses', 'female')" style="cursor: pointer;">
+                💡 I-click ang anumang salita o numero para marinig ang boses
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Check if browser supports speech synthesis
+        if ('speechSynthesis' in window) {
+            console.log('Speech synthesis supported!');
+        } else {
+            console.log('Speech synthesis not supported');
+        }
+
+        function speakText(text, gender = 'female') {
+            // Cancel any ongoing speech
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tl-PH'; // Tagalog Philippines
+            
+            // Set voice based on gender
+            const voices = window.speechSynthesis.getVoices();
+            let selectedVoice = null;
+            
+            if (gender === 'male') {
+                // Try to find a male voice
+                selectedVoice = voices.find(voice => 
+                    voice.name.toLowerCase().includes('male') || 
+                    voice.name.toLowerCase().includes('daniel') ||
+                    voice.name.toLowerCase().includes('alex')
+                );
+            } else {
+                // Try to find a female voice
+                selectedVoice = voices.find(voice => 
+                    voice.name.toLowerCase().includes('female') || 
+                    voice.name.toLowerCase().includes('samantha') ||
+                    voice.name.toLowerCase().includes('karen')
+                );
+            }
+            
+            // If specific gender voice not found, use default
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+            }
+            
+            utterance.rate = 0.9; // Slightly slower for Tagalog
+            utterance.pitch = gender === 'male' ? 0.8 : 1.0;
+            
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function readAllData(gender) {
+            const allTexts = [
+                "Buod ng Kabuuang Bilang ng Asawa para sa taon 2026",
+                "Summary ng Total Wives mula Age 30 hanggang 100:",
+                "Total Wives sa Taon: 71",
+                "Total Wives sa Buwan: 852",
+                "Total Wives sa Linggo: 3,704",
+                "Total Wives sa Araw: 25,932",
+                "Total Wives sa Oras: 622,368",
+                "Total Wives sa Minuto: 37,342,080",
+                "Total Wives sa Segundo: 2,240,524,800"
+            ];
+            
+            let index = 0;
+            
+            function speakNext() {
+                if (index < allTexts.length) {
+                    speakText(allTexts[index], gender);
+                    index++;
+                    setTimeout(speakNext, 3000); // Wait 3 seconds between texts
+                }
+            }
+            
+            speakNext();
+        }
+
+        // Load voices when page loads
+        window.addEventListener('load', () => {
+            window.speechSynthesis.getVoices();
+        });
+
+        // Reload voices if they change
+        window.speechSynthesis.onvoiceschanged = () => {
+            window.speechSynthesis.getVoices();
+        };
+
+        // Add some interactive animations
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animate table rows on scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeIn 0.5s ease-in';
+                    }
+                });
+            });
+
+            document.querySelectorAll('tr').forEach(row => {
+                observer.observe(row);
+            });
+        });
+    </script>
+</body>
+</html>
